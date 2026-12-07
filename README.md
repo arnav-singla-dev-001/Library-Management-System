@@ -139,6 +139,3 @@ This project demonstrates practical implementation of:
 **Arnav Singla**  
 **BITS PILANI HYDERABAD CAMPUS**  
 CSE Student | C++ | Python | Software Development
-
-```
-```
